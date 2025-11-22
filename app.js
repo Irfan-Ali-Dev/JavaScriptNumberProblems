@@ -99,33 +99,22 @@ console.log("Solution # 18");
     function randomInt(min, max) {
         min = Math.round(min);
         max = Math.round(max);
-        
+
+        return Math.floor(Math.random() * (max - min + 1)) + min;
     }
+console.log(randomInt(1, 2));
 
+console.log("Solution # 19");
+    const extNum = parseFloat(45.90)
+    console.log("Total: ", extNum, "USD");
+    
+console.log("Solution # 20");
+    function roundToHalf(num) {
+        return Math.round(num * 2) / 2;
+    }
+    console.log(roundToHalf(4.3));    
+    console.log(roundToHalf(4.1));
+    console.log(roundToHalf(1.75));
+    console.log(roundToHalf(7.26));
 
-// console.log("Solution # 19");
-// console.log("Solution # 20");
-
-
-
-// console.log("Solution # 1");
-// console.log("Solution # 2");
-// console.log("Solution # 3");
-// console.log("Solution # 4");
-// console.log("Solution # 5");
-// console.log("Solution # 6");
-// console.log("Solution # 7");
-// console.log("Solution # 8");
-// console.log("Solution # 9");
-// console.log("Solution # 10");
-// console.log("Solution # 11");
-// console.log("Solution # 12");
-// console.log("Solution # 13");
-// console.log("Solution # 14");
-// console.log("Solution # 15");
-// console.log("Solution # 16");
-// console.log("Solution # 16");
-// console.log("Solution # 17");
-// console.log("Solution # 18");
-// console.log("Solution # 19");
-// console.log("Solution # 20");
+    console.log("Assignment completed");     
